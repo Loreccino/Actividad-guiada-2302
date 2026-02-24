@@ -2,16 +2,29 @@
 
 # 1. CREAR CLASE PRINCIPAL
 class Libro:   
-    título = 0  # atributos de clase
-    autor = 0
-    páginas = 0 
+    título = ""  # atributos de clase
+    autor = ""
+    páginas = "" 
 
 # constructor init
-def __init__(título, autor, páginas):
-    pass
+    def __init__(self, título, autor, páginas):
+        self.título = título
+        self.autor = autor
+        self.páginas = páginas
 
 # métodos accesadores
-
+    def get_título():
+        pass
+    def get_autor():
+        pass
+    def get_páginas():
+        pass
+    def set_título():
+        pass
+    def set_autor():
+        pass
+    def set_páginas():
+        pass
 
 
 # 2. RELACIÓN DE COLABORACIÓN:
@@ -20,18 +33,22 @@ class Biblioteca:
     pass  # atributo libros
 
 # método agregar_libros(libro)
-
+def agregar_libros(libro):
+    pass
 #método mostrar_libros()
-
+def mostrar_libros():
+    pass
 
 # 3. RELACIÓN DE COMPOSICIÓN:
 class Estante:
     pass  #atributo libros
 
 # agregar_libro()
-
+def agregar_libro():
+    pass
 # mostrar_libros()
-
+def mostrar_libros():
+    pass
 
 # 4. PROBAR CÓDIGO
 """
