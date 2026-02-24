@@ -1,30 +1,28 @@
 # ACTIVIDAD - LIBRO
 
 # 1. CREAR CLASE PRINCIPAL
-class Libro:   
-    título = ""  # atributos de clase
-    autor = ""
-    páginas = "" 
+class Libro:
 
-# constructor init
+# constructor init + atrubitos
     def __init__(self, título, autor, páginas):
-        self.título = título
-        self.autor = autor
-        self.páginas = páginas
+        self.__título = título
+        self.__autor = autor
+        self.__páginas = páginas
 
-# métodos accesadores
-    def get_título():
-        pass
-    def get_autor():
-        pass
-    def get_páginas():
-        pass
-    def set_título():
-        pass
-    def set_autor():
-        pass
-    def set_páginas():
-        pass
+# métodos accesadores y mutadores
+    def get_título(self):
+        return self.__título
+    def get_autor(self):
+        return self.__autor
+    def get_páginas(self):
+        return self.__páginas
+    
+    def set_título(self, título_nuevo):
+        self.__título = título_nuevo
+    def set_autor(self, autor_nuevo):
+        self.__autor = autor_nuevo
+    def set_páginas(self, páginas_nuevo):
+        self.__páginas = páginas_nuevo
 
 
 # 2. RELACIÓN DE COLABORACIÓN:
