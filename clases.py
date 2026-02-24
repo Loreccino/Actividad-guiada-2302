@@ -1,5 +1,5 @@
 # ACTIVIDAD - LIBRO
-
+print("-" * 10, "BIBLIOTECA PERSONAL", "-" * 10)
 # 1. CREAR CLASE PRINCIPAL
 class Libro:
 
@@ -34,13 +34,12 @@ class Biblioteca:
 # método agregar_libros(libro)
     def agregar_libro(self, libro):
         self.libros.append(libro)
-        print(f"Se ha agregado {libro}")
+        print(f"\nSe ha agregado {libro.get_título()} a la Biblioteca")
 #método mostrar_libros()
     def mostrar_libros(self):
+        print("\n===== BIBLIOTECA=====")
         for libro in self.libros:
-            print(f"Nombre: {libro.get_título} | Autor: {libro.get_autor()} | N° páginas: {libro.get_páginas()}")
-            if not self.libros:
-                print("No hay libros ejn es estante")
+            print(f"Nombre: {libro.get_título()} | Autor: {libro.get_autor()} | N° páginas: {libro.get_páginas()}")
 
 # 3. RELACIÓN DE COMPOSICIÓN:
 class Estante:
@@ -50,8 +49,10 @@ class Estante:
 # agregar_libro()
     def agregar_libro(self, libro):
         self.libros.append(libro)
+        print(f"\n{libro.get_título()} agregado a Estante")
 # mostrar_libros()
     def mostrar_libros(self):
+        print("\n--- E S T A N T E ---")
         for libro in self.libros:
             print(f"Nombre: {libro.get_título()} | Autor: {libro.get_autor()} | N° páginas: {libro.get_páginas()}")
 
